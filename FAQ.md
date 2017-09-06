@@ -1,4 +1,4 @@
-### I'd like to make a few comment on the documentation. But how and where do we perform reviews?
+### I'd like to make a few comment on the documentation.<br/>But how and where do we perform reviews?
   
 It is easy to comment on fragments in Google Docs. There is no such option on Github. There are two or even three possible solutions
   1. Create Issue and write a comment.
